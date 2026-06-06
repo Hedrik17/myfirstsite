@@ -1,0 +1,121 @@
+    table,
+    th,
+    td {
+        border: 2px solid black;
+        border-collapse: collapse;
+    }
+
+    table {
+        width: 100%;
+        text-align: center;
+        font-size: 24px;
+
+    }
+
+    .pacifico-regular {
+        font-family: "Pacifico", cursive;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+
+    th {
+        color: #FFFFFF;
+        background-color: #1e3a8a;
+    }
+
+    td {
+        background-color: #EAF2FF;
+    }
+
+    td:hover {
+        background-color: rgb(203, 70, 70);
+    }
+
+    main {
+        margin-left: auto;
+        margin-right: auto;
+        width: 80%;
+        margin-top: 100px;
+    }
+
+    /* div {
+    background-color: #1e3a8a;
+    color: yellow;
+    padding: 20px;
+    border-radius: 20px;
+    border: grey solid 3px;
+} */
+
+    h2 {
+        text-align: center;
+    }
+
+    body {
+        background-image: url(https://img.magnific.com/free-vector/green-ornamental-background_1095-118.jpg?semt=ais_hybrid&w=740&q=80);
+        background-size: cover;
+    }
+
+    .humburger {
+        background-color: black;
+        padding: 12px;
+
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: space-around;
+        align-items: start;
+        flex-wrap: wrap-reverse;
+    }
+
+    .item {
+        background-color: orange;
+
+        width: 280px;
+        height: 180px;
+
+        margin: 12px;
+
+        border-radius: 20px;
+    }
+
+    div {
+        background-color: #1e3a8a;
+        color: white;
+        border: 2px solid black;
+        border-collapse: collapse;
+        border-radius: 12px;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+        /* Элементы в колонку */
+        width: 150x;
+        /* Узкая панель */
+        background-color: #fff;
+        padding: 10px 0;
+        height: 100px;
+        -webkit-box-shadow: 27px 32px 33px 13px rgba(34, 60, 80, 0.7);
+        -moz-box-shadow: 27px 32px 33px 13px rgba(34, 60, 80, 0.7);
+        box-shadow: 27px 32px 33px 13px rgba(34, 60, 80, 0.7);
+    }
+
+    /* Стили отдельной кнопки */
+    .button {
+        display: flex;
+        flex-direction: column;
+        /* Иконка над текстом */
+        align-items: center;
+        /* Центровка по горизонтали */
+        padding: 12px 0;
+        text-decoration: none;
+        /* Убрать подчеркивание ссылки */
+        color: #333;
+        font-family: sans-serif;
+        transition: background 0.3s;
+    }
+
+    /* Эффект при наведении */
+    .button:hover {
+        background-color: #f0f0f0;
+    }
